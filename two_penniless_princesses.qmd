@@ -10,18 +10,16 @@ format:
     toc: true
 ---
 
+### Publication details, summary and further reading 
 
+(Text kindly supplied by Amy de Gruchy)
 
-### Publication details, summary and further reading for*Two Penniless Princesses*
-
-(Kindly supplied by Amy de Gruchy)
-
-*Publication*
+#### Publication
 
 January - December 1890, serialized in [*The Monthly Packet*](monthly_packet.qmd), editor C.M. Yonge, publishers Walter Smith and Innes.  
 1891, published by Macmillan
 
-*Summary*
+#### Summary
 
 The tale is a sequel to C.M. Yonge's earlier historical novel, The Caged Lion. It commences in the year 1446, nine years after the murder of James I of Scotland, the caged lion, and the two penniless princesses, his younger daughters Jean and Eleanor, are now sixteen and seventeen. Various warring nobles seek to marry them, to strengthen their own positions. Their brother King James, and his council decide to send them to their elder sister, the wife of the Dauphin of France. They are escorted by Sir Patrick and Lady Lilias Drummond, fictitious characters from The Caged Lion, and accompanied by George, the son of Earl Douglas, disguised as a man at arms, who loves the beautiful wayward princess Jean.
 
@@ -31,7 +29,7 @@ Until the princesses are kidnapped the plot is slow-moving and interest is mainl
 
 The historical information is generally accurate, and in places shows little known aspects of mediaeval life. The aim of the tale seems to have been to inform. There is no overt moral teaching.
 
-**Further reading**
+#### Further reading
 
 For contemporary reviews see L. Madden, *J.B. Shorthouse and C.M. Yonge*, unpublished thesis, University of London Diploma in Librarianship, 1964.
 

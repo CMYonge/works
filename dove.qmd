@@ -10,15 +10,13 @@ format:
     toc: true
 ---
 
-
 ### Publication details, summary and further reading
 
-Text kindly supplied by Amy de Gruchy,  
-and prepared for the website by Esther McGilvray
+(Text kindly supplied by Amy de Gruchy and prepared for the website by Esther McGilvray)
 
 #### Publication
 
-1865 –1866 serialised in Macmillan's Magazine.  
+1865 –1866 serialised in Macmillan's Magazine.\
 1866 Published by Macmillan in 2 volumes
 
 #### Summary
@@ -51,45 +49,42 @@ Minor characters are well drawn as are their relationships with the major ones a
 
 C. M. Yonge shows a wide knowledge of the period, its political, social and cultural life. Her principle aim seems to have been to share this knowledge with the reader, by a mixture of illustration and direct authorial comment. Moral and religious teaching is unobtrusive, good practice being commended or shown to be effective rather than bad practice receiving strong criticism from the omniscient narrator.
 
-**Further Reading**
+#### Further Reading
 
-For contemporary reviews see L. Madden,*J B Shorthouse and C. M. Yonge* unpublished thesis, University of London Diploma in Librarianship. 1964.
+For contemporary reviews see L. Madden, *J B Shorthouse and C. M. Yonge* unpublished thesis, University of London Diploma in Librarianship. 1964.
 
-See also:
-Coleridge, Christabel. *Charlotte Mary Yonge. Her life and letters*. (London: Macmillan, 1903) pp. 225-226  
-Battiscombe, Georgina. *Charlotte Mary Yonge. The story of an uneventful life* (London: Constable, 1943) pp. 130-133  
-Romanes, Ethel. *Charlotte Mary Yonge. An appreciation*. (London and Oxford: Mowbray, 1908) pp. 104-108  
-de Gruchy, Amy. "C. M. Yonge's Historical Novels - The Influence of Scott", 1837-1901 Journal of the Loughborough Victorian Studies Group No 5 pp. 39-40  
-Fairfax Lucy, Alice. "The Other Miss Yonge", *A Chaplet for Charlotte Yonge*. (London: Cresset Press, 1965) pp. 93-94  
-Mare, Margaret and Percival, Alicia C. *Victorian best-seller. The world of Charlotte M. Yonge* (London: Harrap, 1947) pp. 207-8  
+See also: Coleridge, Christabel. *Charlotte Mary Yonge. Her life and letters*. (London: Macmillan, 1903) pp. 225-226\
+Battiscombe, Georgina. *Charlotte Mary Yonge. The story of an uneventful life* (London: Constable, 1943) pp. 130-133\
+Romanes, Ethel. *Charlotte Mary Yonge. An appreciation*. (London and Oxford: Mowbray, 1908) pp. 104-108\
+de Gruchy, Amy. "C. M. Yonge's Historical Novels - The Influence of Scott", 1837-1901 Journal of the Loughborough Victorian Studies Group No 5 pp. 39-40\
+Fairfax Lucy, Alice. "The Other Miss Yonge", *A Chaplet for Charlotte Yonge*. (London: Cresset Press, 1965) pp. 93-94\
+Mare, Margaret and Percival, Alicia C. *Victorian best-seller. The world of Charlotte M. Yonge* (London: Harrap, 1947) pp. 207-8
 
+#### Chapter titles
 
-## Chapter titles
-
-Introduction  
-Chapter I: Master Gottfried's Workshop  
-Chapter II: The Eyrie  
-Chapter III: The Flotsam and Jetsam of the Debateable Ford  
-Chapter IV: Snow-Wreaths When 'Tis Thaw  
-Chapter V: The Young Freiherr  
-Chapter VI: The Blessed Friedmund's Wake  
-Chapter VII: The Schneiderlein's Return  
-Chapter VIII: Passing the Oubliette  
-Chapter IX: The Eaglets  
-Chapter X: The Eagle's Prey  
-Chapter XI: The Choice in Life  
-Chapter XII: Back to the Dovecote  
-Chapter XIII: The Eaglets in the City  
-Chapter XIV: The Double-Headed Eagle  
-Chapter XV: The Rival Eyrie  
-Chapter XVI: The Eagle and the Snake  
-Chapter XVII: Bridging the Ford  
-Chapter XVIII: Friedmund in the Clouds  
-Chapter XIX: The Fight at the Ford  
-Chapter XX: The Wounded Eagle  
-Chapter XXI: Ritter Theurdank  
-Chapter XXII: Peace  
-Chapter XXIII: The Altar of Peace  
-Chapter XXIV: Old Iron and New Steel  
+Introduction\
+Chapter I: Master Gottfried's Workshop\
+Chapter II: The Eyrie\
+Chapter III: The Flotsam and Jetsam of the Debateable Ford\
+Chapter IV: Snow-Wreaths When 'Tis Thaw\
+Chapter V: The Young Freiherr\
+Chapter VI: The Blessed Friedmund's Wake\
+Chapter VII: The Schneiderlein's Return\
+Chapter VIII: Passing the Oubliette\
+Chapter IX: The Eaglets\
+Chapter X: The Eagle's Prey\
+Chapter XI: The Choice in Life\
+Chapter XII: Back to the Dovecote\
+Chapter XIII: The Eaglets in the City\
+Chapter XIV: The Double-Headed Eagle\
+Chapter XV: The Rival Eyrie\
+Chapter XVI: The Eagle and the Snake\
+Chapter XVII: Bridging the Ford\
+Chapter XVIII: Friedmund in the Clouds\
+Chapter XIX: The Fight at the Ford\
+Chapter XX: The Wounded Eagle\
+Chapter XXI: Ritter Theurdank\
+Chapter XXII: Peace\
+Chapter XXIII: The Altar of Peace\
+Chapter XXIV: Old Iron and New Steel\
 Chapter XXV: The Star and the Spark
-

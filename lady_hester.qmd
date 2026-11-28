@@ -10,7 +10,7 @@ format:
     toc: true
 ---
 
-#### Publication details, summary and further reading
+### Publication details, summary and further reading
 
 (Text kindly supplied by Amy de Gruchy)
 
@@ -18,7 +18,7 @@ format:
 
 1874, published by Macmillan
 
-#### Contents
+#### Summary
 
 The main events of the novel are set in England between 1835 and 1849, are described by one of the chief characters at some unstated later date, and arise from happenings in Canada in 1814-15.
 

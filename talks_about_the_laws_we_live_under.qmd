@@ -3,7 +3,7 @@ title: "Talks About the Laws We Live Under, or, at Langley Night School"
 sort_title: "Talks About the Laws We Live Under, or, at Langley Night School"
 year: 1882
 subtitle: "1882"
-slug: "talks about the laws we live under, or, Langley night school"
+slug: "talks_about_the_laws_we_live_under"
 format:
   html:
     toc: true

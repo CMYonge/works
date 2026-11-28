@@ -9,8 +9,6 @@ format:
     toc: true
 ---
 
-#### [Click here to reach the Internet Archive page for](http://www.archive.org/details/pupilsstjohndiv00yonggoog)[The Pupils of St John the Divine](http://www.archive.org/details/pupilsstjohndiv00yonggoog).  
+[**Click here to reach the Internet Archive page forThe Pupils of St John the Divine**](http://www.archive.org/details/pupilsstjohndiv00yonggoog)
 
-#### This book is a Google scan of a Bodleian copy.  
-
-
+This is a Google scan of a Bodleian copy.

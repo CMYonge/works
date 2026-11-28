@@ -10,20 +10,19 @@ format:
     toc: true
 ---
 
+### Publication, summary and further reading
 
-### The Pigeon Pie
-
-#### (Text kindly supplied by Amy de Gruchy)
+(Text kindly supplied by Amy de Gruchy)
 
 #### Publication
 
-November 1851 – October 1852 as a serial in *[The Monthly Packet](monthly_packet.qmd)*,   editor C. M. Yonge, publishers John and Charles Mozley.
+November 1851 – October 1852 as a serial in [*The Monthly Packet*](monthly_packet.qmd), editor C. M. Yonge, publishers John and Charles Mozley.
 
-Book version, 1860 (second edition 1861) also published by Mozleys. Price one shilling.  
-British Library copy is on coarse paper, lacks illustration and clearly aimed at a different class of reader to that envisaged for The Little Duke.  
-A later edition in 1905 published by Mowbray is handsomely bound, with good paper and clear printing.  
+Book version, 1860 (second edition 1861) also published by Mozleys. Price one shilling.\
+British Library copy is on coarse paper, lacks illustration and clearly aimed at a different class of reader to that envisaged for The Little Duke.\
+A later edition in 1905 published by Mowbray is handsomely bound, with good paper and clear printing.
 
-#### Contents
+#### Summary
 
 The tale is set in 1651, at the close of the Civil War. The Royalists have been defeated at the battle of Worcester, and King Charles II and his followers are in flight. The chief characters, the Woodleys, are a Royalist gentry family, impoverished by the war. The eldest son has been fighting for King Charles, and returns home , where he is hidden, but later captured by Parliamentary soldiers, due to the folly of two of the children and the maid, and the treachery of a manservant. His eldest sister helps him to escape; the younger children and the maid recognize and repent of their faults, while the traitor is appropriately punished. The story ends on a cheerful note nine years later. The king has returned in triumph, and the Woodley family are reunited.
 
@@ -37,16 +36,14 @@ This short tale has been largely neglected, but it is well-constructed with well
 
 #### Further Reading
 
-For contemporary reviews see L. Madden,*J.B. Shorthouse and C.M. Yonge*, unpublished thesis, University of London Diploma in Librarianship, 1964.
+For contemporary reviews see L. Madden, *J.B. Shorthouse and C.M. Yonge*, unpublished thesis, University of London Diploma in Librarianship, 1964.
 
 For C.M. Yonge's historical fiction:
 
-Alice Fairfax Lucy, 'The other Miss Yonge', in*A Chaplet for Charlotte Yonge*.  
+Alice Fairfax Lucy, 'The other Miss Yonge', in *A Chaplet for Charlotte Yonge*.\
 Edited for The Charlotte Yonge Society by Georgina Battiscombe and Marghanita Laski. The Cresset Press, London 1965
 
-L.A. de Gruchy, 'C.M. Yonge's historical novels - the influence of Scott', 1837-1901:  
+L.A. de Gruchy, 'C.M. Yonge's historical novels - the influence of Scott', 1837-1901:\
 *Journal of the Loughborough Victorian Studies Group*, no. 5, October 1980, pp. 30-49.
 
-L.A. de Gruchy, *The Monthly Packet*, unpublished thesis, University of London, 1986, p. 153 et seq.  
-
-
+L.A. de Gruchy, *The Monthly Packet*, unpublished thesis, University of London, 1986, p. 153 et seq.
