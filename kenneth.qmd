@@ -9,6 +9,8 @@ format:
     toc: true
 ---
 
+A scanned copy of *Kenneth* can be found in the [Bavarian State Library's Digital Collections (Digitale Sammlungen)](https://www.digitale-sammlungen.de/en/view/bsb10751605).
+
 [Click here for an online text of *Kenneth, Or, The Rear-guard of the Grand Army* from the Internet Archive](https://archive.org/details/kennethorreargu00yonggoog/page/n10/mode/2up) A scan of a copy of *Kenneth* published as Volume 1 in the Tauchnitz "Series for the Young" Leipzig 1860.
 
 Bookplate "Francis Weld Peabody His Book" and a Harvard College Library label. Later, under a Harvard stamp of June 2 1937, the following handwritten "From the library of Francis W Peabody"

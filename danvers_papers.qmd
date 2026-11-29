@@ -9,6 +9,8 @@ format:
     toc: true
 ---
 
+A scanned copy of *The Danvers Papers* can be found in the [Bavarian State Library's Digital Collections (Digitale Sammlungen)](https://www.digitale-sammlungen.de/en/view/bsb10751024).
+
 ### Publication details, summary and further reading
 
 (Text kindly supplied by Amy de Gruchy)

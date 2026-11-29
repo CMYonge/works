@@ -2,7 +2,7 @@
 title: "English Church History"
 sort_title: "English Church History"
 year: 1883
-subtitle: "1883"
+subtitle: "Adapted for use in Day and Sunday Schools and for General Family Reading"
 slug: "english_church_history"
 format:
   html:

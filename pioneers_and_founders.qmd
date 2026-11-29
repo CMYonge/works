@@ -9,4 +9,4 @@ format:
     toc: true
 ---
 
-
+A scanned copy of *Pioneers and Founders* can be found in the [Bavarian State Library's Digital Collections (Digitale Sammlungen)](https://www.digitale-sammlungen.de/en/view/bsb11534122).

@@ -9,7 +9,10 @@ format:
   html:
     toc: true
 ---
-### The Prince and the Page
+A scanned copy of *The Prince and the Page* can be found in the [Bavarian State Library's Digital Collections (Digitale Sammlungen)](https://www.digitale-sammlungen.de/en/view/bsb10751024).
+
+
+### Publication, Summary and Further Reading
 
 (Text kindly supplied by Amy de Gruchy)
 
