@@ -2,7 +2,8 @@
 title: "The Chosen People"
 sort_title: "Chosen People"
 year: 1862
-subtitle: "1862"
+gutenberg_url: "https://www.gutenberg.org/ebooks/7284"
+subtitle: ""
 slug: "chosen_people"
 format:
   html:

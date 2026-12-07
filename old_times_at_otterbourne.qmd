@@ -2,7 +2,8 @@
 title: "Old Times at Otterbourne"
 sort_title: "Old Times at Otterbourne"
 year: 1891
-subtitle: "1891"
+gutenberg_url: "https://www.gutenberg.org/ebooks/24651"
+subtitle: " "
 slug: "old_times_at_otterbourne"
 format:
   html:

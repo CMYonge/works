@@ -3,6 +3,7 @@ title: "Cameos of English History, from Rollo to Edward II"
 sort_title: "Cameos of English History, from Rollo to Edward II"
 year: 1868-1899
 subtitle: "1868-1899"
+gutenberg_url: "https://www.gutenberg.org/ebooks/9474"
 slug: "cameos"
 format:
   html:
