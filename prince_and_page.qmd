@@ -1,9 +1,9 @@
 ---
-title: "The Prince and the Page : A Story of the Last Crusade"
+title: "The Prince and the Page: A Story of the Last Crusade"
 sort_title: "Prince and the Page"
 year: 1866
-subtitle: "1866"
 gutenberg_url: "https://www.gutenberg.org/ebooks/3696"
+ia_url: "https://archive.org/details/princepage0000char"
 slug: "prince_and_page"
 format:
   html:

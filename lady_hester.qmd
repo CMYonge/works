@@ -1,9 +1,9 @@
 ---
-title: "Lady Hester, or, Ursula's Narrative"
+title: "Lady Hester, or, Ursula’s Narrative"
 sort_title: "Lady Hester, or, Ursula's Narrative"
 year: 1874
-subtitle: "1874"
 gutenberg_url: "https://www.gutenberg.org/ebooks/4659"
+ia_url: "https://archive.org/details/ladyhesterorurs00yonggoog"
 slug: "lady_hester"
 format:
   html:

@@ -1,9 +1,9 @@
 ---
-title: "Life of John Coleridge Patteson, Missionary Bishop of the Melanesian Islands"
+title: "The Life of John Coleridge Patteson, Missionary Bishop of the Melanesian Islands"
 sort_title: "Life of John Coleridge Patteson, Missionary Bishop of the Melanesian Islands"
 year: 1873
-subtitle: "1873"
 gutenberg_url: "https://www.gutenberg.org/ebooks/4952"
+ia_url: "https://archive.org/details/a615819301yonguoft"
 slug: "bishop_patteson"
 format:
   html:

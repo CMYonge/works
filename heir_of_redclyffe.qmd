@@ -2,8 +2,8 @@
 title: "The Heir of Redclyffe"
 sort_title: "Heir of Redclyffe"
 year: 1853
-subtitle: "1853"
 gutenberg_url: "https://www.gutenberg.org/ebooks/2505"
+ia_url: "https://archive.org/details/heirofredclyffe00yonguoft"
 slug: "heir_of_redclyffe"
 format:
   html:

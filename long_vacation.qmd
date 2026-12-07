@@ -2,8 +2,8 @@
 title: "The Long Vacation"
 sort_title: "Long Vacation"
 year: 1895
-subtitle: "1895"
 gutenberg_url: "https://www.gutenberg.org/ebooks/5251"
+ia_url: "https://archive.org/details/longvacation00yonguoft"
 slug: "long_vacation"
 format:
   html:

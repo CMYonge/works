@@ -1,8 +1,7 @@
 ---
-title: "The Cunning Woman's Grandson"
+title: "The Cunning Woman’s Grandson: A Tale of Cheddar a Hundred Years Ago"
 sort_title: "Cunning Woman's Grandson"
 year: 1889
-subtitle: "1889"
 slug: "cunning_woman"
 format:
   html:

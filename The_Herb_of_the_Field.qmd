@@ -2,7 +2,7 @@
 title: "The Herb of the Field"
 sort_title: "Herb of the Field"
 year: 1853
-subtitle: "1853"
+ia_url: "https://archive.org/details/herboffieldrepri00yong"
 slug: "The Herb of the Field"
 format:
   html:

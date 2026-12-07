@@ -1,7 +1,8 @@
 ---
-title: "The History of the Life and Death of the Good Knight Sir Tom Thumb"
+title: "The History of the Life and Death of the Good Knight Sir Thomas Thumb, with divers other matters concerning the court of good King Arthur of Britain"
 sort_title: "History of the Life and Death of the Good Knight Sir Tom Thumb"
 year: 1855
+ia_url: "https://archive.org/details/historysirthoma00yonggoog"
 slug: "thomas_thumb"
 format:
   html:

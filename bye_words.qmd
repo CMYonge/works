@@ -1,8 +1,8 @@
 ---
-title: "Bye-words: A Collection of Tales, New and Old"
+title: "Bye-words: A Collection of Tales Old and New"
 sort_title: "Bye-words: A Collection of Tales, New and Old"
 year: 1880
-subtitle: "1880"
+ia_url: "https://archive.org/details/byewordsacollec01yonggoog"
 slug: "bye_words"
 format:
   html:

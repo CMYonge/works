@@ -2,7 +2,7 @@
 title: "Womankind"
 sort_title: "Womankind"
 year: 1877
-subtitle: "1877"
+ia_url: "https://archive.org/details/womankin00yong"
 slug: "womankind"
 format:
   html:

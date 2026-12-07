@@ -1,9 +1,9 @@
 ---
-title: "Heartsease"
+title: "Heartsease, or, The Brother’s Wife"
 sort_title: "Heartsease"
 year: 1854
-subtitle: "1854"
 gutenberg_url: "https://www.gutenberg.org/ebooks/2601"
+ia_url: "https://archive.org/details/heartseaseorbro01yonggoog"
 slug: "heartsease"
 format:
   html:

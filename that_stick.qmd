@@ -2,8 +2,8 @@
 title: "That Stick"
 sort_title: "That Stick"
 year: 1892
-subtitle: "1892"
 gutenberg_url: "https://www.gutenberg.org/ebooks/20323"
+ia_url: "https://archive.org/details/thatstick0000char"
 slug: "that_stick"
 format:
   html:

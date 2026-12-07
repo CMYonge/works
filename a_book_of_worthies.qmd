@@ -1,8 +1,7 @@
 ---
-title: "A Book of Worthies"
+title: "A Book of Worthies, gathered from the Old Histories and now written out anew"
 sort_title: "Book of Worthies"
 year: 1869
-subtitle: "1869"
 slug: "a book of worthies"
 format:
   html:

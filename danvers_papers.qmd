@@ -1,8 +1,8 @@
 ---
-title: "The Danvers Papers"
+title: "The Danvers Papers: An Invention"
 sort_title: "Danvers Papers"
 year: 1867
-subtitle: "1867"
+ia_url: "https://archive.org/details/danverspapersan00yonggoog"
 slug: "danvers_papers"
 format:
   html:

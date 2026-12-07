@@ -2,9 +2,9 @@
 title: "A Reputed Changeling, or, Three Seventh Years Two Centuries Ago"
 sort_title: "Reputed Changeling, or, Three Seventh Years Two Centuries Ago"
 year: 1889
-subtitle: "1889"
 slug: "reputed_changeling"
 gutenberg_url: "https://www.gutenberg.org/ebooks/12449"
+ia_url: "https://archive.org/details/areputedchangel00yonggoog"
 format:
   html:
     toc: true

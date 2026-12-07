@@ -1,9 +1,9 @@
 ---
-title: "Grisly Grisell"
+title: "Grisly Grisell, or, The Laidly Lady of Whitburn: A Tale of the Wars of the Roses"
 sort_title: "Grisly Grisell"
 year: 1893
-subtitle: "1893"
 gutenberg_url: "https://www.gutenberg.org/ebooks/7387"
+ia_url: "https://archive.org/details/grislygrisell0000unse"
 slug: "grisly_grisell"
 format:
   html:

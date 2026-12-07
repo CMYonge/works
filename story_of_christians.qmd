@@ -2,7 +2,7 @@
 title: "The Story of the Christians and the Moors in Spain"
 sort_title: "Story of the Christians and the Moors in Spain"
 year: 1878
-subtitle: "1878"
+ia_url: "https://archive.org/details/storychristians00yonggoog"
 slug: "story_of_christians"
 format:
   html:

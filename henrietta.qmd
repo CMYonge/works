@@ -1,9 +1,9 @@
 ---
-title: "Henrietta's Wish, or Domineering"
+title: "Henrietta’s Wish, or, Domineering: A Tale"
 sort_title: "Henrietta's Wish, or Domineering"
 year: 1850
-subtitle: "1850"
 gutenberg_url: "https://www.gutenberg.org/ebooks/5124"
+ia_url: "https://archive.org/details/henriettaswishor00yongrich"
 slug: "henrietta"
 format:
   html:

@@ -2,8 +2,8 @@
 title: "Chantry House"
 sort_title: "Chantry House"
 year: 1886
-subtitle: "1886"
 gutenberg_url: "https://www.gutenberg.org/ebooks/7378"
+ia_url: "https://archive.org/details/chantryhouse00yong"
 slug: "chantry_house"
 format:
   html:

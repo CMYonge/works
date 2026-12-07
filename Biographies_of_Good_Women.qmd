@@ -1,8 +1,9 @@
 ---
-title: "Biographies of Good Women"
+title: "Biographies of Good Women, chiefly by contributors to ‘The Monthly Packet’"
 sort_title: "Biographies of Good Women"
 slug: "Biographies of Good Women"
 year: 1865
+ia_url: "https://archive.org/details/BiographiesOfGoodWomen"
 format:
   html:
     toc: true

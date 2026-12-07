@@ -1,8 +1,8 @@
 ---
-title: "Talks About the Laws We Live Under, or, at Langley Night School"
+title: "Talks about the Laws we Live under, or, At Langley Night-School"
 sort_title: "Talks About the Laws We Live Under, or, at Langley Night School"
 year: 1882
-subtitle: "1882"
+ia_url: "https://archive.org/details/talksaboutlawsw00yonggoog"
 slug: "talks_about_the_laws_we_live_under"
 format:
   html:

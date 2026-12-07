@@ -2,7 +2,7 @@
 title: "The Making of a Missionary, or, Daydreams in Earnest"
 sort_title: "Making of a Missionary, or, Daydreams in Earnest"
 year: 1890
-subtitle: "1890"
+ia_url: "https://archive.org/details/makingofmissiona00yong"
 slug: "making_of_a_missionary"
 format:
   html:

@@ -2,7 +2,7 @@
 title: "Hannah More"
 sort_title: "Hannah More"
 year: 1888
-subtitle: "1888"
+ia_url: "https://archive.org/details/hannahmore00unkngoog"
 slug: "hannah_more"
 format:
   html:

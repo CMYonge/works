@@ -1,8 +1,8 @@
 ---
-title: "The Disturbing Element, or, Chronicles of the Blue-Bell Society"
+title: "The Disturbing Element, or, Chronicles of the Blue-bell Society"
 sort_title: "Disturbing Element, or, Chronicles of the Blue-Bell Society"
 year: 1878
-subtitle: "1878"
+ia_url: "https://archive.org/details/disturbingeleme00macqgoog"
 slug: "disturbing element, or, chronicles of the Blue-Bell Society"
 format:
   html:

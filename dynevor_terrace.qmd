@@ -1,9 +1,9 @@
 ---
-title: "Dynevor Terrace"
+title: "Dynevor Terrace, or, The Clue of Life"
 sort_title: "Dynevor Terrace"
 year: 1857
-subtitle: "1857"
 gutenberg_url: "https://www.gutenberg.org/ebooks/4235"
+ia_url: "https://archive.org/details/dynevorterraceo00yonggoog"
 slug: "dynevor_terrace"
 format:
   html:

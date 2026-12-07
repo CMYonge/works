@@ -1,9 +1,9 @@
 ---
-title: "The Daisy Chain"
+title: "The Daisy Chain, or, Aspirations: A Family Chronicle"
 sort_title: "Daisy Chain"
 year: 1856
-subtitle: "1856"
 gutenberg_url: "https://www.gutenberg.org/ebooks/3610"
+ia_url: "https://archive.org/details/daisychainorasp00yonggoog"
 slug: "daisychain"
 format:
   html:

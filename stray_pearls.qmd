@@ -1,10 +1,10 @@
 ---
-title: "Stray Pearls: Memoirs of Margaret de Ribaumont, Viscountess de Bellaise"
+title: "Stray Pearls: Memoirs of Margaret de Ribaumont, Viscountess of Bellaise"
 sort_title: "Stray Pearls: Memoirs of Margaret de Ribaumont, Viscountess de Bellaise"
 year: 1883
 gutenberg_url: "https://www.gutenberg.org/ebooks/5708"
+ia_url: "https://archive.org/details/straypearlsmemo00yonggoog"
 slug: "stray_pearls"
-subtitle: "1881 - 1883"
 format:
   html:
     toc: true

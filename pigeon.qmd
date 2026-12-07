@@ -2,8 +2,8 @@
 title: "The Pigeon Pie"
 sort_title: "Pigeon Pie"
 year: 1860
-subtitle: "1860"
 gutenberg_url: "https://www.gutenberg.org/ebooks/2606"
+ia_url: "https://archive.org/details/pigeonpie00yonggoog"
 slug: "pigeon"
 format:
   html:

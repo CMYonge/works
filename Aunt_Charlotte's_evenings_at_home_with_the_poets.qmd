@@ -1,8 +1,8 @@
 ---
-title: "Aunt Charlotte's Evenings at Home with the Poets"
+title: "Aunt Charlotte’s Evenings at Home with the Poets : A Collection of Poems for the Young, with Conversations, Arranged in Twenty-Five Evenings"
 sort_title: "Aunt Charlotte's Evenings at Home with the Poets"
 year: 1881
-subtitle: "1881"
+ia_url: "https://archive.org/details/auntcharlottese00yonggoog"
 slug: "Aunt Charlotte's evenings at home with the poets"
 format:
   html:

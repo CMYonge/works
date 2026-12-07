@@ -2,8 +2,8 @@
 title: "The Chaplet of Pearls, or, The White and Black Ribaumont"
 sort_title: "Chaplet of Pearls"
 year: 1868
-subtitle: "1868"
 gutenberg_url: "https://www.gutenberg.org/ebooks/5274"
+ia_url: "https://archive.org/details/chapletofpearlso00yong"
 slug: "chaplet_of_pearls"
 format:
   html:

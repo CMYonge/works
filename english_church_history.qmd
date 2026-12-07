@@ -1,8 +1,8 @@
 ---
-title: "English Church History"
+title: "English Church History, Adapted for Use in Day and Sunday Schools and for General Family Reading"
 sort_title: "English Church History"
 year: 1883
-subtitle: "Adapted for use in Day and Sunday Schools and for General Family Reading"
+ia_url: "https://archive.org/details/englishchurchhis00yong"
 slug: "english_church_history"
 format:
   html:

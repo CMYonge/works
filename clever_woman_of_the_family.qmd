@@ -3,6 +3,7 @@ title: "The Clever Woman of the Family"
 sort_title: "Clever Woman of the Family"
 year: 1865
 gutenberg_url: "https://www.gutenberg.org/ebooks/3292"
+ia_url: "https://archive.org/details/cleverwomanfami00yonggoog"
 slug: "clever_woman_of_the_family"
 format:
   html:

@@ -2,8 +2,8 @@
 title: "Countess Kate"
 sort_title: "Countess Kate"
 year: 1862
-subtitle: "1862"
 gutenberg_url: "https://www.gutenberg.org/ebooks/3259"
+ia_url: "https://archive.org/details/countesskate00yonguoft"
 slug: "countess_kate"
 format:
   html:

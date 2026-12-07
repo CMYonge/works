@@ -1,8 +1,9 @@
 ---
-title: "My Young Alcides"
+title: "My Young Alcides: A Faded Photograph"
 sort_title: "My Young Alcides"
 year: 1875
 gutenberg_url: "https://www.gutenberg.org/ebooks/4347"
+ia_url: "https://archive.org/details/myyoungalcidesa00yonggoog"
 slug: "my_young_alcides"
 format:
   html:

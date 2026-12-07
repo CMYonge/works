@@ -1,9 +1,9 @@
 ---
-title: "The Dove in the Eagle's Nest"
+title: "The Dove In The Eagle’s Nest"
 sort_title: "Dove in the Eagle's Nest"
 year: 1866
-subtitle: "1866"
 gutenberg_url: "https://www.gutenberg.org/ebooks/3139"
+ia_url: "https://archive.org/details/doveineaglesnes01yonggoog"
 slug: "dove"
 format:
   html:

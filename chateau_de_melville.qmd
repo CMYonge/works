@@ -1,8 +1,7 @@
 ---
-title: "Le Chateau de Melville, ou Recréations du cabinet d'étude" 
+title: "Château de Melville, ou, Recréations du cabinet d’étude, Le"
 sort_title: "Le Chateau de Melville" 
 year: 1839
-subtitle: "1839"
 slug: "chateau_de_melville"
 format:
   html:

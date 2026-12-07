@@ -2,8 +2,8 @@
 title: "The Book of Golden Deeds"
 sort_title: "Book of Golden Deeds"
 year: 1864
-subtitle: "1864"
 gutenberg_url: "https://www.gutenberg.org/ebooks/6489"
+ia_url: "https://archive.org/details/bookofgoldendeed00yongiala"
 slug: "golden_deeds"
 format:
   html:

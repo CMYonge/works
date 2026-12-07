@@ -1,8 +1,8 @@
 ---
-title: "An Old Woman's Outlook in a Hampshire Village"
+title: "An Old Woman’s Outlook in a Hampshire Village"
 sort_title: "Old Woman's Outlook in a Hampshire Village"
 year: 1892
-subtitle: "1892"
+ia_url: "https://archive.org/details/oldwomansoutlook0000unse"
 slug: "old_womans_outlook"
 format:
   html:

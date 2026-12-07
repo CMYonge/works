@@ -1,8 +1,8 @@
 ---
-title: "Pickle and His Page-Boy, or Unlooked for: A Story"
+title: "Pickle and his Page Boy, or, Unlooked For: A Story"
 sort_title: "Pickle and His Page-Boy"
 year: 1882
-subtitle: "1882"
+ia_url: "https://archive.org/details/pickleandhispag00yonggoog"
 slug: "Pickle and his page-boy"
 format:
   html:

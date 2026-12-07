@@ -1,9 +1,9 @@
 ---
-title: "John Keble's Parishes: A History of Hursley and Otterbourne"
+title: "John Keble’s Parishes: A History of Hursley and Otterbourne"
 sort_title: "John Keble's Parishes: A History of Hursley and Otterbourne"
 year: 1898
-subtitle: "1898"
 gutenberg_url: "https://www.gutenberg.org/ebooks/6405"
+ia_url: "https://archive.org/details/a615816700yonguoft"
 slug: "john_keble_parishes"
 format:
   html:

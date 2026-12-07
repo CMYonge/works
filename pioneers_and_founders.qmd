@@ -1,9 +1,9 @@
 ---
-title: "Pioneers and Founders"
+title: "Pioneers and Founders, or, Recent Workers in the Mission Field"
 sort_title: "Pioneers and Founders"
 year: 1871
 gutenberg_url: "https://www.gutenberg.org/ebooks/19308"
-subtitle: ""
+ia_url: "https://archive.org/details/cu31924031232287"
 slug: "pioneers and founders"
 format:
   html:

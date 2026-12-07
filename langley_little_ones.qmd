@@ -1,8 +1,8 @@
 ---
-title: "Langley Little Ones : Six Stories"
+title: "Langley Little Ones: Six Stories by Charlotte M. Yonge"
 sort_title: "Langley Little Ones"
 year: 1882
-subtitle: "1882"
+ia_url: "https://archive.org/details/langleylittleon00yonggoog"
 slug: "langley_little_ones"
 format:
   html:

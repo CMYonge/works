@@ -2,8 +2,8 @@
 title: "Two Penniless Princesses"
 sort_title: "Two Penniless Princesses"
 year: 1891
-subtitle: "1891"
 gutenberg_url: "https://www.gutenberg.org/ebooks/2942"
+ia_url: "https://archive.org/details/twopennilessprin0000yong"
 slug: "two_penniless_princesses"
 format:
   html:

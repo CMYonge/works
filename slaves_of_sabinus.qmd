@@ -1,8 +1,7 @@
 ---
-title: "Slaves of Sabinus, Jew & Gentile"
+title: "The Slaves of Sabinus, Jew & Gentile"
 sort_title: "Slaves of Sabinus, Jew & Gentile"
 year: 1890
-subtitle: "1890"
 slug: "slaves_of_sabinus"
 format:
   html:

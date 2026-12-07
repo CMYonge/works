@@ -1,8 +1,8 @@
 ---
-title: "Musings over the Christian Year and Lyra Innocentium"
+title: "Musings over the “Christian Year” and “Lyra Innocentium”"
 sort_title: "Musings over the Christian Year and Lyra Innocentium"
 year: 1871
-subtitle: "1871"
+ia_url: "https://archive.org/details/musingsoverchris0000yong"
 slug: "musings"
 format:
   html:

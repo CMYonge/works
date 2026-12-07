@@ -1,8 +1,8 @@
 ---
-title: "P's & Q's: Or, the Question of Putting Upon"
+title: "P’s and Q’s, or, the Question of Putting Upon"
 sort_title: "P's & Q's"
 year: 1872
-subtitle: "1872"
+ia_url: "https://archive.org/details/psandqsorquesti00yonggoog"
 slug: "Ps_&_Qs"
 format:
   html:

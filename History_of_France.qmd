@@ -4,6 +4,7 @@ sort_title: "History of France"
 year: 1878
 slug: "History of France"
 gutenberg_url: "https://www.gutenberg.org/files/17287/17287-h/17287-h.htm"
+ia_url: "https://archive.org/details/historyfrance00yonggoog"
 format:
   html:
     toc: true

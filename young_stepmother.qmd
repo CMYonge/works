@@ -1,9 +1,9 @@
 ---
-title: "Young Stepmother: A Chronicle of Mistakes"
+title: "The Young Step-mother, or, A Chronicle of Mistakes"
 sort_title: "Young Stepmother: A Chronicle of Mistakes"
 year: 1861
-subtitle: "1861"
 gutenberg_url: "https://www.gutenberg.org/ebooks/5843"
+ia_url: "https://archive.org/details/youngstepmother00yonggoog"
 slug: "young_stepmother"
 format:
   html:

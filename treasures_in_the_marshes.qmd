@@ -2,7 +2,7 @@
 title: "The Treasures in the Marshes"
 sort_title: "Treasures in the Marshes"
 year: 1893
-subtitle: "1893"
+ia_url: "https://archive.org/details/treasuresinmars00yonggoog"
 slug: "treasures in the marshes"
 format:
   html:

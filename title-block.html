@@ -2,12 +2,15 @@ $if(title)$
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">$title$</h1>
-$if(subtitle)$
-<p class="subtitle lead">$subtitle$</p>
+$if(year)$
+<p class="subtitle lead">$year$</p>
 $endif$
 </div>
 </header>
 $endif$
 $if(gutenberg_url)$
 <p class="gutenberg-link"><strong><a href="$gutenberg_url$">Read free online at Project Gutenberg</a></strong></p>
+$endif$
+$if(ia_url)$
+<p class="gutenberg-link"><strong><a href="$ia_url$">Scanned copy at the Internet Archive</a></strong></p>
 $endif$

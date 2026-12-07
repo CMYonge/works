@@ -1,8 +1,8 @@
 ---
-title: "A Pictorial History of the World's Great Nations"
+title: "A Pictorial History of the World’s Great Nations, from the Earliest Dates to the Present Time"
 sort_title: "Pictorial History of the World's Great Nations"
 year: 1882
-subtitle: "1882"
+ia_url: "https://archive.org/details/pictorialhistory0003char"
 slug: "pictorial_history_of_the_worlds_great_nations"
 format:
   html:

@@ -1,8 +1,8 @@
 ---
-title: "The Constable's Tower, or, the Times of Magna Carta"
+title: "The Constable’s Tower, or, The Times of Magna Charta"
 sort_title: "Constable's Tower, or, the Times of Magna Carta"
 year: 1891
-subtitle: "1891"
+ia_url: "https://archive.org/details/constablestowero00yong"
 slug: "constables_tower"
 format:
   html:

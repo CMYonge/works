@@ -3,6 +3,7 @@ title: "More Bywords"
 sort_title: "More Bywords"
 year: 1890
 gutenberg_url: "https://www.gutenberg.org/ebooks/12095"
+ia_url: "https://archive.org/details/morebywords00yong"
 slug: "more_bywords"
 format:
   html:

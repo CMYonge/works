@@ -1,9 +1,9 @@
 ---
-title: "The Armourer's 'Prentices"
+title: "The Armourer’s ’Prentices"
 sort_title: "Armourer's 'Prentices"
 year: 1883-1884
-subtitle: "1883-1884"
 gutenberg_url: "https://www.gutenberg.org/ebooks/9959"
+ia_url: "https://archive.org/details/armourersprenti00yonggoog"
 slug: "armourers_prentices"
 format:
   html:

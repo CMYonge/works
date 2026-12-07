@@ -2,9 +2,9 @@
 title: "Beechcroft at Rockstone"
 sort_title: "Beechcroft at Rockstone"
 year: 1888
-subtitle: "1888"
 slug: "beechcroft_at_rockstone"
 gutenberg_url: "https://www.gutenberg.org/ebooks/5156"
+ia_url: "https://archive.org/details/beechcroftatrock01yong"
 format:
   html:
     toc: true

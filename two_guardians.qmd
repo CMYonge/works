@@ -1,9 +1,9 @@
 ---
-title: "The Two Guardians, or, Home in This World"
+title: "The Two Guardians; or, Home in this World"
 sort_title: "Two Guardians, or, Home in This World"
 year: 1852
 gutenberg_url: "https://www.gutenberg.org/ebooks/9926"
-subtitle: ""
+ia_url: "https://archive.org/details/twoguardiansorh01yonggoog"
 slug: "two_guardians"
 format:
   html:

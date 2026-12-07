@@ -1,8 +1,9 @@
 ---
-title: "Founded on Paper"
+title: "Founded on Paper, or, Uphill and Downhill between the Two Jubilees"
 sort_title: "Founded on Paper"
 slug: "founded_on_paper"
 year: 1898
+ia_url: "https://archive.org/details/foundedonpapero00yonggoog"
 format:
   html:
     toc: true

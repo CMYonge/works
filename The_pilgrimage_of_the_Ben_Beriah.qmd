@@ -1,8 +1,8 @@
 ---
-title: "The Pilgrimage of the Ben Beriah"
+title: "The Pilgrimage of the Ben Beriah: A Novel"
 sort_title: "Pilgrimage of the Ben Beriah"
 year: 1899
-subtitle: "1899"
+ia_url: "https://archive.org/details/pillarshouseoru00yonggoog"
 slug: "The_pilgrimage_of_the_Ben_Beriah"
 format:
   html:

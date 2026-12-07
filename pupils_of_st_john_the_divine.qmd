@@ -1,8 +1,8 @@
 ---
-title: "The Pupils of St John the Divine"
+title: "The Pupils of St. John the Divine"
 sort_title: "Pupils of St John the Divine"
 year: 1868
-subtitle: "1868"
+ia_url: "https://archive.org/details/cu31924029329046"
 slug: "pupils_of_st_john_the_divine"
 format:
   html:

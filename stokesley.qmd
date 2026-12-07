@@ -2,8 +2,8 @@
 title: "The Stokesley Secret"
 sort_title: "Stokesley Secret"
 year: 1861
-subtitle: "1861"
 gutenberg_url: "https://www.gutenberg.org/ebooks/3411"
+ia_url: "https://archive.org/details/stokesleysecret00yong"
 slug: "stokesley"
 format:
   html:

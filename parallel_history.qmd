@@ -1,8 +1,8 @@
 ---
-title: "A Parallel History of France and England"
+title: "A Parallel History of France and England, consisting of Outlines and Dates"
 sort_title: "Parallel History of France and England"
 year: 1871
-subtitle: "1871"
+ia_url: "https://archive.org/details/aparallelhistor00yonggoog"
 slug: "parallel_history"
 format:
   html:

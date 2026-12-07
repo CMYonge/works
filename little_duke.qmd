@@ -1,9 +1,9 @@
 ---
-title: "The Little Duke, or Richard the Fearless"
+title: "The Little Duke, or, Richard the Fearless"
 sort_title: "Little Duke"
 year: 1854
-subtitle: "1854"
 gutenberg_url: "https://www.gutenberg.org/ebooks/3048"
+ia_url: "https://archive.org/details/littleduke00yonggoog"
 slug: "little_duke"
 format:
   html:

@@ -1,8 +1,8 @@
 ---
-title: "The Instructive Picture Book"
+title: "The Instructive Picture Book, or, Lessons from the Vegetable World"
 sort_title: "Instructive Picture Book"
 year: 1857
-subtitle: "1857"
+ia_url: "https://archive.org/details/instructivepict00yong"
 slug: "instructive_picture_book"
 format:
   html:

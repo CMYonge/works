@@ -2,8 +2,8 @@
 title: "Hopes and Fears, or, Scenes from the Life of a Spinster"
 sort_title: "Hopes and Fears, or, Scenes from the Life of a Spinster"
 year: 1860
-subtitle: "1860"
 gutenberg_url: "https://www.gutenberg.org/ebooks/26156"
+ia_url: "https://archive.org/details/hopesandfearsor00yonggoog"
 slug: "hopes_fears"
 format:
   html:
